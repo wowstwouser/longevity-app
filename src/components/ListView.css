@@ -1,0 +1,81 @@
+.list-view-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.list-view-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #2c3e50;
+  text-align: center;
+}
+
+.list-view-content {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Style the root list */
+.list-view-content ul.root {
+  list-style: none;
+  padding-left: 0;
+}
+
+.list-view-content ul {
+  list-style: disc;
+  padding-left: 30px;
+  margin: 10px 0;
+}
+
+.list-view-content li {
+  margin: 8px 0;
+  padding: 4px 0;
+}
+
+/* Focus node styling - main goals and priorities */
+.list-view-content .focus-node {
+  background-color: #fff3cd;
+  padding: 10px 15px;
+  border-left: 4px solid #ffc107;
+  font-weight: 600;
+  margin: 12px 0;
+  border-radius: 4px;
+}
+
+/* Focus category styling - section headers */
+.list-view-content .focus-category {
+  color: #0066cc;
+  font-weight: 700;
+  font-size: 18px;
+  display: block;
+  margin: 15px 0 8px 0;
+}
+
+/* Limit/Avoid styling - warnings */
+.list-view-content .limit-avoid {
+  background-color: #f8d7da;
+  padding: 10px 15px;
+  border-left: 4px solid #dc3545;
+  font-weight: 600;
+  margin: 12px 0;
+  border-radius: 4px;
+  color: #721c24;
+}
+
+/* Bold text in content */
+.list-view-content strong,
+.list-view-content b {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+/* Preserve markdown-style bold */
+.list-view-content li::before {
+  font-weight: normal;
+}
+
